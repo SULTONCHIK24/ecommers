@@ -1,0 +1,21 @@
+# Virtual environment
+ww/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Database (agar local bo‘lsa)
+*.db
+*.sqlite3
